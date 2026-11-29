@@ -17,7 +17,7 @@ Examen del Parcial III de Aprendizaje Automático III (IN1042, Ibero León).
 | Problema | Cuaderno | Lo que eligieron |
 |---|---|---|
 | 1 · CardioRitmo Wearable | `ecg/problema1_ecg.ipynb` | Intento 25 de Optuna (865 parámetros) en **INT8 estática**: 9.6 KB, sensibilidad 98.6 %, especificidad 99.7 %, AUC 0.998 |
-| 2 · TrasladoSeguro | `taxi/problema2_taxi.ipynb` | |
+| 2 · TrasladoSeguro | `taxi/problema2_taxi.ipynb` | **Q-learning con 5,000 episodios** (`q_qlearning.npy`): con lluvia, 100 % entregados, 0 ilegales y 16.10 pasos en promedio (sin lluvia, 12.62 pasos) |
 
 ## Descripción
 
