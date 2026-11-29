@@ -1,7 +1,26 @@
-# Examen del Parcial III de Aprendizaje Automático III (IN1042, Ibero León).
+# aa3-examen-p3-equipo-LuisFranMares
 
-*aa3-examen-p3-equipo-LuisFranMares*
+Examen del Parcial III de Aprendizaje Automático III (IN1042, Ibero León).
 
+**Integrantes:**
+- Diego Mares Rodriguez
+- Luis Pablo López Iracheta
+- Francisco Marín
 
-Problema 1 · CardioRitmo Wearable: búsqueda multiobjetivo con Optuna (desempeño vs. número de parámetros) para obtener un detector de latidos anormales de ≤ 2,000 parámetros con ≥ 95 % de sensibilidad y especificidad. Exportación a ONNX, cuantización INT8 y despliegue en una página web para el celular.
-Problema 2 · TrasladoSeguro: Q-learning y SARSA en Taxi-v3 con lluvia, evaluados con los criterios del cliente (≥ 98 % entregas, 0 maniobras ilegales y ≤ 17 pasos en promedio).
+**Quién hizo qué:** 
+- **Diego Mares Rodriguez:** 
+- **Luis Pablo López Iracheta:** 
+- **Francisco Marín:** 
+
+**URL de la página:** https://luispablo54.github.io/aa3-examen-p3-equipo-LuisFranMares/latidos/
+
+| Problema | Cuaderno | Lo que eligieron |
+|---|---|---|
+| 1 · CardioRitmo Wearable | `ecg/problema1_ecg.ipynb` | |
+| 2 · TrasladoSeguro | `taxi/problema2_taxi.ipynb` | |
+
+## Descripción
+
+**Problema 1 · CardioRitmo Wearable:** búsqueda multiobjetivo con Optuna (desempeño vs. número de parámetros) para obtener un detector de latidos anormales de ≤ 2,000 parámetros con ≥ 95 % de sensibilidad y especificidad. Exportación a ONNX, cuantización INT8 y despliegue en una página web para el celular.
+
+**Problema 2 · TrasladoSeguro:** Q-learning y SARSA en Taxi-v3 con lluvia, evaluados con los criterios del cliente (≥ 98 % entregas, 0 maniobras ilegales y ≤ 17 pasos en promedio).
