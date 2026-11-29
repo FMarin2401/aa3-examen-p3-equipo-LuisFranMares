@@ -1,0 +1,5 @@
+modelo,version,parametros,kb,ms,sensibilidad,especificidad,auc,cumple,elegido
+Intento 0,float32,13057,74.07,0.0654,0.9904,0.9966,0.9984,False,False
+Intento 25,float32,865,26.48,0.031,0.9832,0.9966,0.9983,True,False
+Intento 25,INT8 dinámica,865,7.47,0.0731,0.9832,0.9966,0.9983,True,False
+Intento 25,INT8 estática,865,9.64,0.0412,0.9856,0.9966,0.9985,True,True
