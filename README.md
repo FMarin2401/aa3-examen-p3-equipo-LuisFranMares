@@ -7,12 +7,14 @@ Examen del Parcial III de Aprendizaje Automático III (IN1042, Ibero León).
 - Luis Pablo López Iracheta
 - Francisco Marín
 
-**Quién hizo qué:** 
-- **Diego Mares Rodriguez:** 
-- **Luis Pablo López Iracheta:** 
-- **Francisco Marín:** 
+**Quién hizo qué:**
+- **Diego Mares Rodriguez:** subió la estructura del zip de inicio y resolvió el Problema 1: intento 0, búsqueda con Optuna, elección y prueba, ONNX e INT8, `resultados_ecg.csv`, `optuna_ecg.csv`, los archivos de `docs/latidos/` y las respuestas R1 a R5.
+- **Luis Pablo López Iracheta:** creó el repositorio y GitHub Pages, integró el Problema 1 en `main` (README del modelo elegido y `.gitignore`) y resolvió el Problema 2: Q-learning y SARSA con lluvia, curvas, `resultados_taxi.csv`, las tablas Q, el episodio en cuadros y las respuestas R1 a R5.
+- **Francisco Marín:** probó la página en su celular (`ecg/captura_celular.png`), completó R3 del Problema 1 con lo medido en el teléfono, revisó las especificaciones de los dos problemas contra los archivos entregados y completó este README.
 
 **URL de la página:** https://luispablo54.github.io/aa3-examen-p3-equipo-LuisFranMares/latidos/
+
+**Captura del celular:** `ecg/captura_celular.png` (iPhone: sensibilidad 96.5 % y especificidad 99.1 % en los 200 latidos de la página, con las dos versiones).
 
 | Problema | Cuaderno | Lo que eligieron |
 |---|---|---|
